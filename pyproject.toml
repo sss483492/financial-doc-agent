@@ -1,0 +1,16 @@
+[project]
+name = "Financial-DOC-Agent"
+version = "0.1.0"
+description = "Landing AI Financial Hackathon"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.13"
+
+dependencies = [
+    "requests",
+    "streamlit",
+    "langchain",
+    "boto3",
+    "langchain_aws",
+    "langchain_community",
+    "faiss-cpu",
+]
